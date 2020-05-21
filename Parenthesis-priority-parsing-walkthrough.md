@@ -135,7 +135,7 @@ parenthesis_depth: 1
 ```
 ```
 x+(3x+5*x)
-        ^
+         ^
 ----------
          +
       /      \
@@ -147,6 +147,23 @@ x+(3x+5*x)
         /   \      |  
        3     x     x
 state_: Value
+cache_: ""
+parenthesis_depth: 0
+```
+```
+x+(3x+5*x)
+         ^
+----------
+         +
+      /      \
+    x         ()
+               |
+               + 
+            /     \
+          *        * 
+        /   \      |  
+       3     x     x
+state_: Done
 cache_: ""
 parenthesis_depth: 0
 ```
