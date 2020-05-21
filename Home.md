@@ -4,4 +4,4 @@
 
 TODO: Usage documentation
 
-TODO: Design documentation
+[Design](https://github.com/Avid29/Calc/wiki/Design)
