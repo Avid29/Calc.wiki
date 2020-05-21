@@ -1,1 +1,1 @@
-Calc parses, converting strings to "Expression Trees".
+Calc parses, converting strings to [Expression Trees](https://github.com/Avid29/Calc/wiki/Expression-Trees).
