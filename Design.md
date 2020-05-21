@@ -1,5 +1,5 @@
 "Calc" is built in 3 separate parts.
-- Parsing
+- [Parsing](https://github.com/Avid29/Calc/wiki/Parsing)
 - Simplification
 - Printing
 
