@@ -8,6 +8,6 @@ When parsing more complex expressions with many operations the parser will work 
 
 [Sample: x+(3x+5*x)](https://github.com/Avid29/Calc/wiki/Parenthesis-priority-parsing-walkthrough)
 
-Each function needs to be parsed differently. As a result, each function has its own parser. These parsers implement the [function parser interface](https://github.com/Avid29/Calc/wiki/Function-parser). While parsing a function, the root parser is in the function state.
+Each function needs to be parsed differently. As a result, each function has its own parser. These parsers implement the [function parser interface](https://github.com/Avid29/Calc/wiki/Function-parser). The beginning of a function is indicated by a ``'\'`` and are ended with a non-alphabetic character. While parsing a function, the root parser is in the function state.
 
 [Sample: 5*\sin{5x+\sin{10}}](https://github.com/Avid29/Calc/wiki/Sinusoidal-parsing-walkthrough)
