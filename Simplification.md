@@ -6,4 +6,4 @@ This is incredibly simple when everything is numerical, but gets far more compli
 
 [Simplifying terms](https://github.com/Avid29/Calc/wiki/Simplifying-terms)
 
-Parenthesis complicate things too, however a few tricks handle them. When a parenthesis simplifies, the parenthesis checks if its parent has a higher than or equal (``>=``) [priority](https://github.com/Avid29/Calc/wiki/Priorities) to its ``child_``. If that condition is met, the parenthesis are unnecessary. If that condition is not met, the parent operator is either a ``'*'`` or a ``'^'``. 
+Parenthesis complicate things too, however a few tricks handle them. When a parenthesis simplifies, the parenthesis checks if its parent has a higher than or equal (``>=``) [priority](https://github.com/Avid29/Calc/wiki/Priorities) to its ``child_``. If that condition is met, the parenthesis are unnecessary. If that condition is not met, the parent operator is either a ``'*'`` or a ``'^'``. These operators can follow the distributive property, so the parenthesis are taken care of like that.
