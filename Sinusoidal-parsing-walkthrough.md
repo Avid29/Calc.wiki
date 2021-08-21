@@ -266,8 +266,8 @@ depth_: 0
    *     sin
   / \     |
  5   x    10
-state_: Function
-cache_: "sin"
+state_: Done
+cache_: "" 
 ```
 ```
 5*\sin{5x+\sin{10}}
